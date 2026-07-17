@@ -1,0 +1,283 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Robina Anees",
+    "slug": "dr-robina-anees",
+    "verified": true,
+    "specialty": "Gynecologist",
+    "specialtyUrdu": "ماہر امراض نسواں",
+    "designation": "Consultant",
+    "qualification": [
+      "MBBS",
+      "FCPS (Obstetrics & Gynecology)"
+    ],
+    "experience": "18 Years",
+    "patientSatisfaction": "96%",
+    "fee": "Rs. 2,000",
+    "hospital": "Islamabad Health Services",
+    "location": "Naval Anchorage, Islamabad",
+    "contactNumber": "042-34500888",
+    "timings": {
+      "Monday": "05:30 PM - 09:30 PM",
+      "Tuesday": "05:30 PM - 09:30 PM",
+      "Wednesday": "05:30 PM - 09:30 PM",
+      "Thursday": "05:30 PM - 09:30 PM",
+      "Friday": "05:30 PM - 09:30 PM",
+      "Saturday": "05:30 PM - 09:30 PM"
+    },
+    "qualificationsDetail": [
+      {
+        "institute": "Punjab University, Lahore",
+        "degree": "MBBS"
+      },
+      {
+        "institute": "College Of Physicians & Surgeons Pakistan",
+        "degree": "FCPS (Gynae & Obs)"
+      }
+    ],
+    "services": [
+      "Laproscopy And Hysteroscopy",
+      "Cesarean Section",
+      "Antenatal Checkup",
+      "Gynecological Surgeries",
+      "Hysterectomy",
+      "Obstetrics & Gynecology",
+      "Prenatal Invasive Tests"
+    ],
+    "diseases": [
+      "Endometriosis",
+      "Pregnancy",
+      "Menopause",
+      "Ectopic Pregnancy",
+      "Bacterial Vaginosis"
+    ],
+    "symptoms": [
+      "Menstrual Issues",
+      "Pregnancy",
+      "Breast scan",
+      "Bleeding after sex",
+      "Pregnancy induced Vomiting",
+      "Miscarriage",
+      "IVF related query",
+      "Tubal block",
+      "IUI related query"
+    ],
+    "expertise": [
+      "PCOS",
+      "PID",
+      "STIs",
+      "Contraception management",
+      "Pregnancy complications",
+      "Menstrual disorders",
+      "Uterine prolapse",
+      "Ovarian cysts",
+      "Infertility"
+    ],
+    "image": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Nadia Hassan",
+    "slug": "dr-nadia-hassan",
+    "verified": true,
+    "specialty": "Gynecologist",
+    "specialtyUrdu": "ماہر امراض نسواں",
+    "designation": "Consultant",
+    "qualification": [
+      "MBBS",
+      "MCPS (Obs & Gynae)"
+    ],
+    "experience": "11 Years",
+    "patientSatisfaction": "100%",
+    "fee": "Rs. 1,500",
+    "hospital": "Islamabad Health Services",
+    "location": "Naval Anchorage, Islamabad",
+    "contactNumber": "042-34500888",
+    "timings": {
+      "Monday": "05:00 PM - 07:00 PM",
+      "Tuesday": "05:00 PM - 07:00 PM",
+      "Wednesday": "05:00 PM - 07:00 PM",
+      "Thursday": "05:00 PM - 07:00 PM",
+      "Friday": "05:00 PM - 07:00 PM",
+      "Saturday": "05:00 PM - 07:00 PM"
+    },
+    "qualificationsDetail": [
+      {
+        "institute": "University Of Karachi",
+        "degree": "MBBS"
+      },
+      {
+        "institute": "College Of Physicians & Surgeons Pakistan",
+        "degree": "MCPS (Obs & Gynae)"
+      }
+    ],
+    "services": [
+      "Infertility Treatment",
+      "Epidural Analgesia",
+      "Cesarean Section",
+      "Clinical Breast Examination (CBE)",
+      "Tubal Ligation",
+      "Antenatal Checkup",
+      "Antenatal Exercises",
+      "Contraception Advice"
+    ],
+    "diseases": [
+      "Endometriosis",
+      "Pregnancy",
+      "Menopause",
+      "Ectopic Pregnancy",
+      "Bacterial Vaginosis"
+    ],
+    "symptoms": [
+      "Menstrual Issues",
+      "Pregnancy",
+      "Breast scan",
+      "Bleeding after sex",
+      "Pregnancy induced Vomiting",
+      "Miscarriage",
+      "IVF related query",
+      "Tubal block",
+      "IUI related query"
+    ],
+    "expertise": [
+      "PCOS",
+      "PID",
+      "STIs",
+      "Contraception management",
+      "Pregnancy complications",
+      "Menstrual disorders",
+      "Uterine prolapse",
+      "Ovarian cysts",
+      "Infertility"
+    ],
+    "image": "https://randomuser.me/api/portraits/women/65.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Mahwish Noor",
+    "slug": "dr-mahwish-noor",
+    "verified": true,
+    "specialty": "General Surgeon",
+    "specialtyUrdu": "جنرل سرجن",
+    "designation": "Consultant",
+    "qualification": [
+      "MBBS",
+      "FCPS (General Surgery)"
+    ],
+    "experience": "8 Years",
+    "patientSatisfaction": "100%",
+    "fee": "Rs. 1,500",
+    "hospital": "Islamabad Health Services",
+    "location": "Naval Anchorage, Islamabad",
+    "contactNumber": "042-34500888",
+    "timings": {
+      "Friday": "05:00 PM - 07:00 PM"
+    },
+    "qualificationsDetail": [
+      {
+        "institute": "Isra University, Hyderabad",
+        "degree": "MBBS"
+      },
+      {
+        "institute": "College Of Physicians & Surgeons Pakistan",
+        "degree": "FCPS (General Surgery)"
+      }
+    ],
+    "services": [
+      "Bariatric Surgery",
+      "Parotid Surgery",
+      "Abdominal Surgery",
+      "Carotid Endarterectomy",
+      "Inguinal Hernia Repairs",
+      "Mastectomy",
+      "Tonsillectomy",
+      "Partial Colectomy",
+      "Modified Radical Mastectomy"
+    ],
+    "diseases": [
+      "Hernia",
+      "Piles",
+      "Intestinal Obstruction",
+      "Appendicitis",
+      "Pilonidal Cyst",
+      "Anal Fissure/Fistula"
+    ],
+    "symptoms": [
+      "Hernia",
+      "Testicular pain",
+      "Varicose veins",
+      "Ulcer",
+      "Swelling",
+      "Appendicitis",
+      "Breast cancer"
+    ],
+    "expertise": [
+      "General Surgery",
+      "Hernias"
+    ],
+    "image": "https://randomuser.me/api/portraits/women/68.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Asst. Prof. Dr. Iffat Irshad",
+    "slug": "asst-prof-dr-iffat-irshad",
+    "verified": true,
+    "specialty": "Gynecologist",
+    "specialtyUrdu": "ماہر امراض نسواں",
+    "designation": "Assistant Professor",
+    "qualification": [
+      "MBBS",
+      "FCPS (Obstetrician & Gynecologist)"
+    ],
+    "experience": "13 Years",
+    "patientSatisfaction": "0%",
+    "fee": "Rs. 1,500",
+    "hospital": "Islamabad Health Services",
+    "location": "Naval Anchorage, Islamabad",
+    "contactNumber": "042-34500888",
+    "timings": {
+      "Wednesday": "05:00 PM - 07:00 PM",
+      "Thursday": "05:00 PM - 07:00 PM"
+    },
+    "qualificationsDetail": [
+      {
+        "institute": "University Of Health Sciences, Lahore",
+        "degree": "MBBS"
+      },
+      {
+        "institute": "College Of Physicians & Surgeons Pakistan",
+        "degree": "FCPS (Obstetrician & Gynecologist)"
+      }
+    ],
+    "diseases": [
+      "Endometriosis",
+      "Pregnancy",
+      "Menopause",
+      "Ectopic Pregnancy",
+      "Bacterial Vaginosis"
+    ],
+    "symptoms": [
+      "Menstrual Issues",
+      "Pregnancy",
+      "Breast scan",
+      "Bleeding after sex",
+      "Pregnancy induced Vomiting",
+      "Miscarriage",
+      "IVF related query",
+      "Tubal block",
+      "IUI related query"
+    ],
+    "expertise": [
+      "PCOS",
+      "PID",
+      "STIs",
+      "Contraception management",
+      "Pregnancy complications",
+      "Menstrual disorders",
+      "Uterine prolapse",
+      "Ovarian cysts",
+      "Infertility"
+    ],
+    "image": "https://randomuser.me/api/portraits/women/55.jpg"
+  }
+]
