@@ -73,9 +73,9 @@ export default function ServicesSection() {
               </p>
 
               <div className="mt-5">
-                <button className="text-sm font-medium text-blue-600 hover:text-blue-800">
+                <a href="/doctors" className="text-sm font-medium text-blue-600 hover:text-blue-800">
                   View Doctors →
-                </button>
+                </a>
               </div>
             </div>
           ))}
