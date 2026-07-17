@@ -7,7 +7,6 @@ import Link from "next/link";
 export default function DoctorsPage() {
   const doctors = doctorsData;
 
-
   return (
     <main className="bg-gradient-to-b from-[rgba(52,71,213,0.92)] to-white overflow-hidden">
       {/* HERO */}
@@ -117,7 +116,8 @@ export default function DoctorsPage() {
                     </div>
 
                     <span className="px-3 py-2 rounded-full bg-green-100 text-green-700 text-xs font-semibold">
-                      {Object.values(doctor.timings || {})?.[0] || "Available"}
+                      {(Object.values(doctor.timings ?? {}) as string[])[0] ??
+                        "Available"}
                     </span>
                   </div>
 
